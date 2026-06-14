@@ -1,0 +1,6 @@
+Subject: URGENT: Your account has been compromised
+From: <security-alert@fake-bank-login.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear user, we detected suspicious activity. Please login immediately to verify your credentials: http://malicious-site.com/login

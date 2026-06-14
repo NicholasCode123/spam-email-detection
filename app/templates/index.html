@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="card">
+        <div class="card-header">
+            <div class="app-icon">📁</div>
+            <h1>Email Spam Detector</h1>
+            <p>Unggah file email berformat <strong>.eml</strong> untuk menganalisis status validitasnya secara instan.</p>
+        </div>
+
+        <div class="card-body">
+            <div class="upload-container" id="dropZone">
+                <input type="file" id="fileInput" accept=".eml" hidden>
+                <div class="upload-icon">✉️</div>
+                <p class="upload-text" id="uploadText">Tarik & lepas file .eml di sini atau <span>Cari File</span></p>
+                <p class="file-info hidden" id="fileInfo"></p>
+            </div>
+
+            <button id="uploadBtn" class="hidden">Analisis File Email</button>
+
+            <div id="resultBox" class="hidden">
+                <p class="result-label">Hasil Analisis:</p>
+                <div id="resultText"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
